@@ -7,7 +7,7 @@
 
 ### 3.1. Página **Home**
 
-```markdown
+
 # Feira em Casa — WIKI
 
 **Links rápidos:**  
