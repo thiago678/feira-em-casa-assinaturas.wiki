@@ -1,7 +1,7 @@
 # Sequência de Telas
 
 
-<img width="400" height="400" alt="UC001 —Assinar Serviço de Feira" src="https://github.com/user-attachments/assets/d924f47a-bd0d-46a5-b928-0d8fe05986e7" />
+<img width="400" height="800" alt="UC001 —Assinar Serviço de Feira" src="https://github.com/user-attachments/assets/d924f47a-bd0d-46a5-b928-0d8fe05986e7" />
 
 
 **Links rápidos:**  
