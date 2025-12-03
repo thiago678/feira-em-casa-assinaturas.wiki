@@ -1,5 +1,8 @@
 # Sequência de Telas
 
+<img width="1920" height="1080" alt="UC001 — UC001 Assinar Serviço de Feira" src="https://github.com/user-attachments/assets/17d750a1-6402-4174-90de-4e1a1ef516f2" />
+
+
 **Links rápidos:**  
 Home • Diagrama de Sequência • Sequência de Telas • Planejamento • Protótipo • Diagrama de Sequência e Diagrama de Classes de Projeto • Contribuição Individual • Modelagem Banco de Dados • Referências
 
