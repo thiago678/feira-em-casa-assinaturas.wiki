@@ -45,3 +45,5 @@ O diagrama de sequência descreve a interação entre o **Assinante** e os princ
 
 - **Diagrama Draw.io:** `uc001_assinar_servico_feira.drawio`  
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/1449666d-f8b0-4b0c-bf76-a47a1ca60439" />
+
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/f9acc0d1-19be-4f04-b0b9-7c260c54baf5" />
