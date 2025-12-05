@@ -43,8 +43,7 @@ O diagrama de sequência descreve a interação entre o **Assinante** e os princ
 
 ## Arquivo do Diagrama
 
-- **Diagrama Draw.io:** <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/5cd9248d-f8fd-47b0-a7b2-47a531a63494" />
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/1449666d-f8b0-4b0c-bf76-a47a1ca60439" />
+- **Diagrama Draw.io:** https://github.com/thiago678/feira-em-casa-assinaturas está nos commits
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/f9acc0d1-19be-4f04-b0b9-7c260c54baf5" />
 
