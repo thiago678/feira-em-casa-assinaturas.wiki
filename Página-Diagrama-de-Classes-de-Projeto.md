@@ -115,5 +115,5 @@ Ele garante coerência entre o modelo estático (classes) e o fluxo do sistema r
 ## Arquivo Complementar
 O diagrama pode ser encontrado como:
 
-- **Arquivo Draw.io:** `uc001_sequencia_assinar_feira.drawio`  
+- **Arquivo Draw.io:** [`uc001_sequencia_assinar_feira.drawio`  ](https://github.com/thiago678/feira-em-casa-assinaturas/blob/main/Diagrama%20de%20classes.drawio.png) está em commits
 - **Imagem PNG:** <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/1cf486a6-4386-44f8-8ba8-8c5c7c471229" />
