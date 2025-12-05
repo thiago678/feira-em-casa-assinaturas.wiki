@@ -43,7 +43,7 @@ O diagrama de sequência descreve a interação entre o **Assinante** e os princ
 
 ## Arquivo do Diagrama
 
-- **Diagrama Draw.io:** `uc001_assinar_servico_feira.drawio`  
+- **Diagrama Draw.io:** [`uc001_assinar_servico_feira.drawio`  ](https://app.diagrams.net/?title=Diagrama%20sem%20nome.drawio&lightbox=1&page-id=AxAqsXYPXDCDJMYlV7jA&client=1)
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/1449666d-f8b0-4b0c-bf76-a47a1ca60439" />
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/f9acc0d1-19be-4f04-b0b9-7c260c54baf5" />
