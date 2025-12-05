@@ -59,6 +59,9 @@
 ---
 
 ## Ferramentas Utilizadas
+- ### 🎬 Vídeo Referência
+[![Video](https://img.youtube.com/vi/KwaGEF3asQQ/0.jpg)](https://www.youtube.com/watch?v=KwaGEF3asQQ)  
+*Arquitetura em Camadas com Java — MVC, Services e Repository.*
 
 - **diagrams.net (draw.io)** — construção dos diagramas UML.  
 - **GitHub Wiki** — documentação do projeto.  
