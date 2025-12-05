@@ -109,6 +109,93 @@ O catálogo inclui diferentes frutas (banana, maçã, laranja...), legumes (ceno
 - `janela_horario`
 - `status` (pendente, em_transporte, entregue)
 
+## 🧩 Relação entre Modelo Lógico (SQL) e Classes Java
+
+### Assinante.java → tabela ASSINANTE
+Representa os dados do assinante no sistema.
+
+### Plano.java → tabela PLANO
+Regras do plano contratado.
+
+### Produto.java → tabela PRODUTO
+Itens disponíveis no catálogo.
+
+### Catalogo.java → tabelas CATALOGO e CATALOGO_PRODUTO (N:N)
+Lista semanal de produtos.
+
+### Cesta.java → tabela CESTA
+Cesta da semana.
+
+### ItemCesta.java → tabela ITEM_CESTA
+Itens dentro da cesta.
+
+### Endereco.java → tabela ENDERECO
+Local de entrega.
+
+### Cartao.java → tabela CARTAO
+Pagamento do assinante.
+
+### Pagamento.java → tabela PAGAMENTO
+Transação associada à assinatura.
+
+### Assinatura.java → tabela ASSINATURA
+Processo completo da assinatura.
+
+### Entrega.java → tabela ENTREGA
+Agendamento e status da entrega.
+
+## 💾 Inserts de Exemplo — Banco de Dados Feira em Casa
+
+### ASSINANTE
+```sql
+INSERT INTO Assinante (nome, celular, email)
+VALUES 
+('Thiago Azevedo', '11988887777', 'thiago@teste.com'),
+('Maria Silva', '11999998888', 'maria@teste.com');
+
+INSERT INTO Plano (nome, valor_base, qtd_frutas_permitidas, qtd_legumes_permitidos, qtd_verduras_permitidas)
+VALUES
+('Plano Básico', 39.90, 2, 2, 2),
+('Plano Plus', 59.90, 4, 4, 4),
+('Plano Premium', 89.90, 6, 6, 4);
+
+INSERT INTO Produto (nome, tipo_produto)
+VALUES
+('Banana', 'FRUTA'),
+('Maçã', 'FRUTA'),
+('Cenoura', 'LEGUME'),
+('Batata', 'LEGUME'),
+('Alface', 'VERDURA'),
+('Couve', 'VERDURA');
+
+INSERT INTO Catalogo (data_semana)
+VALUES (CURDATE());
+
+INSERT INTO Catalogo_Produto (id_catalogo, id_produto)
+SELECT 1, id_produto FROM Produto;
+
+INSERT INTO Cesta (data_semana)
+VALUES (CURDATE());
+
+INSERT INTO Item_Cesta (id_cesta, id_produto, quantidade)
+VALUES
+(1, 1, 2),  -- 2 bananas
+(1, 3, 1),  -- 1 cenoura
+(1, 5, 2);  -- 2 alfaces
+
+INSERT INTO Endereco (logradouro, numero, complemento, bairro, cidade, cep)
+VALUES
+('Rua Flores', '123', 'Apto 10', 'Centro', 'São Paulo', '01000-000');
+
+INSERT INTO Assinatura (id_assinante, id_plano, id_cesta, id_endereco, protocolo, status, data_criacao)
+VALUES
+(1, 2, 1, 1, 'PRT-20250001', 'ATIVA', CURDATE());
+
+INSERT INTO Entrega (id_assinatura, data_prevista, janela_horario, status)
+VALUES
+(1, CURDATE() + INTERVAL 3 DAY, '08:00 - 12:00', 'PENDENTE');
+
+
 ---
 
 ## Script SQL 
