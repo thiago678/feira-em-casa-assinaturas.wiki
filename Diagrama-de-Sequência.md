@@ -43,8 +43,7 @@ O diagrama de sequência descreve a interação entre o **Assinante** e os princ
 
 ## Arquivo do Diagrama
 
-- **Diagrama Draw.io:**  https://app.diagrams.net/?title=Diagrama%20sem%20nome.drawio&lightbox=1&page-id=AxAqsXYPXDCDJMYlV7jA&client=1
-
+- **Diagrama Draw.io:** https://app.diagrams.net/#LDiagrama%20sem%20nome.drawio#%7B"pageId"%3A"AxAqsXYPXDCDJMYlV7jA"%7D
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/1449666d-f8b0-4b0c-bf76-a47a1ca60439" />
 
