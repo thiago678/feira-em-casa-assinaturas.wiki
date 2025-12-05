@@ -1,7 +1,4 @@
 
-**Links rápidos:**  
-Home • Diagrama de Sequência • Sequência de Telas • Planejamento • Protótipo • Diagrama de Sequência e Diagrama de Classes de Projeto • Contribuição Individual • Modelagem Banco de Dados • Referências
-
 ---
 
 ## Diagrama de Sequência — UC001 Assinar Serviço de Feira
