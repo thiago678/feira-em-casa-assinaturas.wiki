@@ -86,7 +86,7 @@ O diagrama completo em PlantUML está disponível como:
 
 ## Arquivo do Diagrama
 
-- **Diagrama Draw.io:** https://github.com/thiago678/feira-em-casa-assinaturas está nos commits
+- **Diagrama Draw.io:** https://github.com/thiago678/feira-em-casa-assinaturas/blob/main/Diagrama%20de%20sequencia.drawio.png está nos commits
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/44f696ff-9a0e-48ed-bb4c-8d8a938c37e8" />
 
