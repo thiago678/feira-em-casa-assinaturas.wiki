@@ -90,6 +90,8 @@ O diagrama completo em PlantUML está disponível como:
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/44f696ff-9a0e-48ed-bb4c-8d8a938c37e8" />
 
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/533d807d-1130-4e18-b732-9112525ee88b" />
+
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/f9acc0d1-19be-4f04-b0b9-7c260c54baf5" />
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/04cb63c6-8c3b-4838-afbf-26674553c1b3" />
