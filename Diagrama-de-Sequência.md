@@ -7,106 +7,81 @@ Home • Diagrama de Sequência • Sequência de Telas • Planejamento • Pro
 
 ## Diagrama de Sequência — UC001 Assinar Serviço de Feira
 
-O diagrama de sequência apresenta de forma estruturada todas as interações entre o Assinante e os componentes internos do sistema durante o processo completo de assinatura do serviço de feira.
-O fluxo inicia na validação do celular e termina na confirmação do pagamento, criação da assinatura e agendamento da entrega.
+O diagrama de sequência descreve a interação entre o **Assinante** e os principais componentes do sistema durante o processo completo de assinatura da feira.  
+Ele documenta a dinâmica desde a validação do celular até o pagamento e a criação da assinatura.
 
-Participantes do Processo
-Ator Principal:
+---
 
-Assinante
+## **Participantes do Processo**
 
-Objetos / Componentes Internos do Sistema:
+### **Ator Principal**
+- **Assinante**
 
-TelaAssinatura — Interface gráfica onde o assinante realiza as ações.
+### **Objetos / Componentes Internos**
+- `TelaAssinatura`  
+- `AssinaturaController`  
+- `AssinaturaService`  
+- `GatewaySMS`  
+- `Catalogo`  
+- `Cesta`  
+- `PagamentoService`  
+- `GatewayCartao`  
+- `Assinatura`  
+- `Entrega`  
 
-AssinaturaController — Camada que coordena o fluxo entre a tela e os serviços.
+---
 
-AssinaturaService — Contém a lógica central da assinatura (validação, plano, cesta, endereço, protocolo).
+## **Fluxo Descritivo (Resumo Detalhado)**
 
-GatewaySMS — Serviço externo responsável pelo envio do código de validação via SMS.
+### **1. Validação do Celular**
+1. O assinante informa seu número na `TelaAssinatura`.  
+2. O `AssinaturaController` solicita ao `AssinaturaService` a geração do código.  
+3. O `GatewaySMS` envia o código.  
+4. O assinante digita o código, e o sistema valida.  
+   - Se válido → continua o fluxo.  
+   - Se inválido → solicita novo código.
 
-Catalogo — Responsável por fornecer os produtos da semana por tipo (frutas, legumes, verduras).
+---
 
-Cesta — Representa a cesta semanal montada pelo assinante.
+### **2. Seleção do Plano**
+5. O sistema apresenta os planos disponíveis.  
+6. O assinante escolhe o plano desejado e o controller confirma a escolha.
 
-PagamentoService — Serviço responsável por processar e validar pagamentos.
+---
 
-GatewayCartao — Operadora que autoriza ou recusa transações com cartão.
+### **3. Listagem dos Produtos e Montagem da Cesta**
+7. O `Catalogo` fornece listas de:
+   - frutas  
+   - legumes  
+   - verduras  
+8. O assinante escolhe os itens permitidos pelo plano.  
+9. A `Cesta` é criada e recebe cada item escolhido.
 
-Assinatura — Entidade criada após aprovação do pagamento.
+---
 
-Entrega — Responsável pelo agendamento da entrega da cesta.
+### **4. Registro do Endereço**
+10. O endereço do assinante é informado, validado e armazenado.
 
-Descrição do Fluxo — Principais Mensagens
-1. Validação de Celular
+---
 
-O assinante informa seu número de celular na TelaAssinatura.
+### **5. Pagamento**
+11. O assinante informa os dados do cartão.  
+12. O `PagamentoService` envia a transação ao `GatewayCartao`.  
+13. Se aprovado:
+   - O pagamento é registrado.  
+   - A `Assinatura` é criada.  
+   - Um **protocolo** é gerado.  
+   - A entrega é agendada pela classe `Entrega`.  
 
-O AssinaturaController solicita ao AssinaturaService a geração de um código de validação.
+### **6. Conclusão**
+14. A `TelaAssinatura` exibe o resumo final da assinatura, protocolo e detalhes da entrega.
 
-O AssinaturaService gera o código e envia via GatewaySMS.
+---
 
-O assinante digita o código recebido; o sistema valida o código.
+## **Arquivo Complementar**
+O diagrama completo em PlantUML está disponível como:
 
-Se válido → prossegue.
 
-Se inválido → o sistema solicita novo código.
-
-2. Seleção do Plano
-
-O sistema solicita ao AssinaturaService a lista de planos disponíveis.
-
-O assinante escolhe um plano e o AssinaturaController registra a seleção.
-
-3. Listagem de Produtos e Montagem da Cesta
-
-O AssinaturaController consulta o Catalogo para listar produtos por tipo:
-
-frutas
-
-legumes
-
-verduras
-
-O assinante escolhe os itens desejados em cada categoria.
-
-O AssinaturaService cria uma Cesta e adiciona cada item selecionado.
-
-4. Registro do Endereço
-
-O assinante informa seu endereço; o sistema registra e exibe o resumo do endereço.
-
-5. Pagamento
-
-O assinante informa os dados do cartão de crédito.
-
-O PagamentoService envia a transação ao GatewayCartao.
-
-Se aprovado:
-
-O pagamento é registrado.
-
-O AssinaturaService cria a Assinatura, gera o protocolo e agenda a entrega via Entrega.
-
-A TelaAssinatura exibe a confirmação, o protocolo e os dados da entrega.
-
-Resumo do Processo
-
-O caso de uso UC001 abrange:
-
-Validação de identidade via SMS
-
-Escolha do plano
-
-Seleção detalhada dos itens da cesta
-
-Registro do endereço
-
-Processamento do pagamento
-
-Criação da assinatura, geração do protocolo e agendamento da entrega
-
-Cada etapa é refletida diretamente no diagrama de sequência completo, demonstrando o papel de cada participante e a ordem precisa de mensagens necessárias para concluir a assinatura da feira semanal.
 
 ---
 
