@@ -263,19 +263,6 @@ CREATE TABLE Entrega (
     FOREIGN KEY (id_assinatura) REFERENCES Assinatura(id_assinatura)
 );
 
-```sql
 
-# 💾 Inserts de Exemplo — Banco de Dados Feira em Casa
 
-Abaixo estão exemplos de registros para popular o banco após criar as tabelas.
-
----
-
-## 👤 ASSINANTE
-
-```sql
-INSERT INTO Assinante (nome, celular, email)
-VALUES 
-('Thiago Azevedo', '11988887777', 'thiago@teste.com'),
-('Maria Silva', '11999998888', 'maria@teste.com');
 
