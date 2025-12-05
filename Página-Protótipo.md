@@ -18,20 +18,3 @@ O protótipo foi construído para representar o fluxo principal do caso de uso *
 9. Tela de pagamento
 10. Tela de confirmação e protocolo
 
----
-
-## Arquivos do Protótipo
-
-- Arquivo de protótipo (figma / draw.io / outra ferramenta):  
-  - `prototipo_feira_em_casa.drawio` ou link do Figma (a ser inserido)
-- Capturas de tela (PNG):  
-  - `tela_01_home.png`  
-  - `tela_02_validacao_celular.png`  
-  - `tela_03_selecao_plano.png`  
-  - `tela_04_frutas.png`  
-  - `tela_05_legumes.png`  
-  - `tela_06_verdurass.png`  
-  - `tela_07_resumo_cesta.png`  
-  - `tela_08_endereco.png`  
-  - `tela_09_pagamento.png`  
-  - `tela_10_confirmacao.png`
